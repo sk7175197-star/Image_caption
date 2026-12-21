@@ -1,13 +1,13 @@
-# 🖼️ SnapCaption: AI-Powered Image Captioning System
+# 🖼️ Image Caption: AI-Powered Image Captioning System
 
 ## 🌐 Live Demo
 Try the live demo on Hugging Face Spaces:
-👉 [SnapCaption Live Demo](https://huggingface.co/spaces/anuraggupta9/SnapCaption)
+👉 [Image_Caption Live Demo](https://huggingface.co/spaces/anuraggupta9/SnapCaption)
 
 ---
 
 ## 📌 Overview
-SnapCaption is a deep learning-based image captioning system that automatically generates meaningful natural language descriptions for images. The project combines a pretrained CNN model (VGG16) for visual feature extraction with an LSTM-based decoder for sequence generation.
+ImageCaption is a deep learning-based image captioning system that automatically generates meaningful natural language descriptions for images. The project combines a pretrained CNN model (VGG16) for visual feature extraction with an LSTM-based decoder for sequence generation.
 The model is trained on the Flickr8k dataset and learns to generate captions that describe the content of unseen images.
 
 ---
@@ -113,8 +113,8 @@ SnapCaption/
 ## ⚙️ Installation
 Clone the repository:
 ```bash
-git clone https://github.com/anuraggupta9/SnapCaption.git
-cd SnapCaption
+git clone https://github.com/sk7175197-star/Image_caption.git
+cd Image_caption
 ```
 
 Install dependencies:
@@ -156,9 +156,9 @@ a dog is running through the grass
 ---
 
 ## 👨‍💻 Author
-**Anurag Kumar**
-Integrated Mtech(Btech+Mtech) in Mathematics and Computing
-Indian Institute of Technology (ISM) Dhanbad
+**Sakshi Jha**
+B.Tech in Computer Science and Engineering (CSE)
+Shobhit University
 
 ---
 
